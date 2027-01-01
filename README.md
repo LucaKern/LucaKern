@@ -10,6 +10,7 @@ I build open source software at [DeepReturn](https://github.com/DeepReturn) in B
 
 | Project | What it does |
 | --- | --- |
+| [Rotawerk](https://github.com/DeepReturn/rotawerk) | Plans staff rosters and checks them against Swiss working hours rules. Early version, [try it in your browser](https://deepreturn.github.io/rotawerk/) |
 | [Claude Sessions](https://github.com/DeepReturn/claude-sessions) | Shows in the Mac menu bar which Claude Code sessions need you, which are working and which just finished |
 | [bexio-export](https://github.com/DeepReturn/bexio-export) | Saves your bexio accounting data, PDFs and files to your own computer in open formats |
 | [Mundart Diktat](https://github.com/LucaKern/mundart-diktat) | Speak Swiss German, get High German text. Runs offline on the Mac, early version |
