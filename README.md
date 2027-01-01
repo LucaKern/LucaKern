@@ -1,6 +1,6 @@
 ### Hi, I'm Luca 👋
 
-I work at [DeepReturn GmbH](https://github.com/DeepReturn) in Bern, Switzerland. In my free time, I build open source software and fix bugs in tools other people rely on.
+I'm the founder of [DeepReturn GmbH](https://github.com/DeepReturn) in Bern, Switzerland. In my free time, I build open source software and fix bugs in tools other people rely on.
 
 ## What I'm building
 
