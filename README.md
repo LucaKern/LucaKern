@@ -30,4 +30,4 @@ I reported a crash in [cbor2](https://github.com/agronholm/cbor2), a Python libr
 
 ---
 
-I work with Claude Code on most of this. Questions, bug reports and ideas are welcome as an issue in any of the projects, in German or English.
+Questions, bug reports and ideas are welcome as an issue in any of the projects, in German or English.
