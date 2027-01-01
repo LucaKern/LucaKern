@@ -17,7 +17,7 @@ I'm the founder of [DeepReturn GmbH](https://github.com/DeepReturn) in Bern, Swi
 
 ## Security research
 
-I reported a crash in [cbor2](https://github.com/agronholm/cbor2), a Python library for reading and writing CBOR data. The maintainer published it as [GHSA-ffh5-vwcq-7ccw](https://github.com/agronholm/cbor2/security/advisories/GHSA-ffh5-vwcq-7ccw) and credited me. The details are in my [write-up](https://github.com/LucaKern/security-research).
+I look for security problems in open source software and report them privately, so maintainers can fix them before they become public. Published findings are in my [security-research](https://github.com/LucaKern/security-research) repository.
 
 ## Fixes I've proposed to other projects
 
